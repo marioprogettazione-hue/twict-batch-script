@@ -26,7 +26,7 @@
     const DATA_URL = 'http://localhost:8000/supporto_campo.csv';
     const TELEGRAM_ENABLED = true;
 const TELEGRAM_BOT_TOKEN = '8496326531:AAF-9ZrpWxDqkdtwqlAbrj2fwqw_EjD7_K4'
-const TELEGRAM_CHAT_ID = '309073153';
+const TELEGRAM_CHAT_ID = '-5188498948';
     // SHA-256 della password corretta
 const INSTALL_PASSWORD_HASH = 'de390135849545276402c92b65805d823f2cc17d01d7c412f1af6065d7dcde7f';
 
