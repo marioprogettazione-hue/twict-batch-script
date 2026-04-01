@@ -13,8 +13,8 @@
 // @connect      fibercop-pnrrnew.twict.io
 // @connect      *
 // @connect      api.telegram.org
-// @updateURL    https://raw.githubusercontent.com/marioprogettazione-hue/twict-batch-script/main/twict-batch.user_2.js
-// @downloadURL  https://raw.githubusercontent.com/marioprogettazione-hue/twict-batch-script/main/twict-batch.user_2.js
+// @updateURL    https://raw.githubusercontent.com/marioprogettazione-hue/twict-batch-script/refs/heads/main/twict-batch.user_2.js
+// @downloadURL  https://raw.githubusercontent.com/marioprogettazione-hue/twict-batch-script/refs/heads/main/twict-batch.user_2.js
 // ==/UserScript==
 
 (function () {
